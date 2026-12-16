@@ -1,3 +1,10 @@
+# [0.52.0](https://github.com/IBM/networking-java-sdk/compare/0.51.2...0.52.0) (2026-12-16)
+
+
+### Features
+
+* **dns-svcs:** add clear custom resolver cache feature ([#237](https://github.com/IBM/networking-java-sdk/issues/237)) ([7e7be41](https://github.com/IBM/networking-java-sdk/commit/7e7be41fca1ff4ed089308cd27a903fbc85ac711))
+
 ## [0.51.2](https://github.com/IBM/networking-java-sdk/compare/0.51.1...0.51.2) (2026-10-28)
 
 
